@@ -1,0 +1,42 @@
+{
+  "implementation": "impl_A_hasselt",
+  "description": "Urban FTTH rollout, Hasselt. Design delivered by an in-house team.",
+  "language": "nl",
+  "task_types": [
+    {
+      "code": "trenching",
+      "name": "Sleufwerk",
+      "unit": "m",
+      "crew": "civils",
+      "description": "Open-cut civil works: excavation, bedding, backfill and compaction of trenches, including directional drilling where open cut is not possible, road and driveway crossings, and the placement of all inspection chambers and access boxes along the route."
+    },
+    {
+      "code": "blowing",
+      "name": "Blazen",
+      "unit": "m",
+      "crew": "cable",
+      "description": "Installing duct and subduct, and blowing or jetting fibre optic cable through it. Covers the backbone and distribution network, not customer service drops."
+    },
+    {
+      "code": "splicing",
+      "name": "Splitsen",
+      "unit": "pcs",
+      "crew": "jointing",
+      "description": "Fibre jointing and termination work: splice closures, street cabinets and the point of presence. Includes tray layout, fibre management and OTDR acceptance testing."
+    },
+    {
+      "code": "connecting",
+      "name": "Aansluiten",
+      "unit": "pcs",
+      "crew": "drops",
+      "description": "Customer-side work: the service drop from the distribution point to the premises, and the in-home termination at each address."
+    },
+    {
+      "code": "restoration",
+      "name": "Herstel",
+      "unit": "m2",
+      "crew": "civils",
+      "description": "Reinstatement of surfaces disturbed by the works: asphalt, concrete, paving and grass, to the road authority's specification."
+    }
+  ]
+}

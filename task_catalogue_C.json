@@ -1,0 +1,28 @@
+{
+  "implementation": "impl_C_partner",
+  "description": "Rural FTTH rollout delivered with a partner. Layers arrive from the partner's CAD system with coded names. NOTE: this partner is contracted on only three work packages, so the task breakdown is much coarser than elsewhere.",
+  "language": "en",
+  "task_types": [
+    {
+      "code": "civils",
+      "name": "Civils",
+      "unit": "m",
+      "crew": "civils",
+      "description": "All ground works as a single package: open trench, directional drilling, road crossings, placement of every chamber and access box, and the reinstatement of all disturbed surfaces afterwards. One crew, one rate."
+    },
+    {
+      "code": "cabling",
+      "name": "Cabling",
+      "unit": "m",
+      "crew": "cable",
+      "description": "All duct and cable installation as a single package: duct and microduct, blowing backbone and distribution fibre, aerial spans and the poles that carry them, customer service drops, and the premises termination."
+    },
+    {
+      "code": "jointing",
+      "name": "Jointing",
+      "unit": "pcs",
+      "crew": "jointing",
+      "description": "Fibre jointing and active-equipment locations only: splice closures, street cabinets and the point of presence. Includes testing."
+    }
+  ]
+}

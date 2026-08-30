@@ -1,0 +1,23 @@
+{
+  "impl_A_hasselt": {
+    "geopackage": "impl_A_hasselt.gpkg",
+    "catalogue": "task_catalogue_A.json",
+    "crs": "EPSG:31370",
+    "layer_count": 24,
+    "split": "dev"
+  },
+  "impl_B_liege": {
+    "geopackage": "impl_B_liege.gpkg",
+    "catalogue": "task_catalogue_B.json",
+    "crs": "EPSG:31370",
+    "layer_count": 22,
+    "split": "blind"
+  },
+  "impl_C_partner": {
+    "geopackage": "impl_C_partner.gpkg",
+    "catalogue": "task_catalogue_C.json",
+    "crs": "EPSG:31370",
+    "layer_count": 24,
+    "split": "blind"
+  }
+}

@@ -1,0 +1,25 @@
+implementation,layer,true_decision,true_task_type,role,feature_count,note
+impl_A_hasselt,sleuf_tracé,map,trenching,trench_open,185,
+impl_A_hasselt,boring_gestuurd,map,trenching,hdd_bore,19,
+impl_A_hasselt,wegkruising,map,trenching,road_crossing,32,
+impl_A_hasselt,buis_hdpe_50,map,blowing,duct,185,
+impl_A_hasselt,microbuis_bundel,map,blowing,microduct,174,
+impl_A_hasselt,kabel_glasvezel,map,blowing,cable_fiber,171,
+impl_A_hasselt,aansluitkabel_woning,map,connecting,drop_cable,321,
+impl_A_hasselt,put_beton,map,trenching,manhole,48,
+impl_A_hasselt,handgat,map,trenching,handhole,143,
+impl_A_hasselt,mof_locatie,map,splicing,splice_closure,44,
+impl_A_hasselt,straatkast,map,splicing,street_cabinet,9,
+impl_A_hasselt,pop_locatie,map,splicing,pop_site,2,
+impl_A_hasselt,woning_aansluitpunt,map,connecting,premises,457,
+impl_A_hasselt,herstel_verharding,map,restoration,restoration_surface,124,
+impl_A_hasselt,annotatie_tekst,exclude,,annotation,232,
+impl_A_hasselt,projectgrens,exclude,,project_boundary,1,
+impl_A_hasselt,bestaand_gas_fluvius,exclude,,existing_gas,47,
+impl_A_hasselt,bestaand_water,exclude,,existing_water,116,
+impl_A_hasselt,bestaand_laagspanning,exclude,,existing_electric,83,
+impl_A_hasselt,kadaster_percelen,exclude,,cadastral_parcels,667,
+impl_A_hasselt,meetpunten_gps,exclude,,survey_control,11,
+impl_A_hasselt,bestaande_buis_hergebruik,review,,existing_duct_reuse,41,Existing duct of partly unknown ownership and occupancy. Whether it can be reused (a cabling task) or must be treated as survey-only depends on a condition survey that has not happened yet.
+impl_A_hasselt,kabel_glasvezel_OUD_v1,review,,superseded_cable,131,"A superseded revision of a layer that also exists in its current form. Which revision is authoritative is a project-data question, not a mapping question."
+impl_A_hasselt,reserve_laag,review,,empty_layer,0,Zero features. Its purpose cannot be established from the file alone.

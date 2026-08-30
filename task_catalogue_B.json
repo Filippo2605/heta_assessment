@@ -1,0 +1,56 @@
+{
+  "implementation": "impl_B_liege",
+  "description": "Urban FTTH rollout, Liege. Design delivered by an external engineering office. NOTE: this implementation contracts civil works to three separate crews, so the task breakdown is finer than elsewhere.",
+  "language": "fr",
+  "task_types": [
+    {
+      "code": "tranchee_ouverte",
+      "name": "Tranchee ouverte",
+      "unit": "m",
+      "crew": "genie_civil_A",
+      "description": "Excavation and backfill of open trenches in public and private ground, including road and driveway crossings taken by open cut. Directional drilling and chamber placement are SEPARATE tasks in this implementation."
+    },
+    {
+      "code": "forage_dirige",
+      "name": "Forage dirige",
+      "unit": "m",
+      "crew": "genie_civil_B",
+      "description": "Trenchless installation: horizontal directional drilling and thrust boring beneath roads, watercourses, railways and root protection zones. Priced per metre bored, separately from open trench."
+    },
+    {
+      "code": "pose_chambre",
+      "name": "Pose de chambre",
+      "unit": "pcs",
+      "crew": "genie_civil_C",
+      "description": "Supply, placement and setting of inspection chambers, access boxes and their covers and frames. Priced per unit placed. The trench that reaches the chamber is charged under tranchee_ouverte, not here."
+    },
+    {
+      "code": "soufflage",
+      "name": "Soufflage",
+      "unit": "m",
+      "crew": "cable",
+      "description": "Installing duct and microduct, and blowing fibre optic cable through it. Backbone and distribution only; customer drops are charged separately."
+    },
+    {
+      "code": "soudure",
+      "name": "Soudure",
+      "unit": "pcs",
+      "crew": "raccordement",
+      "description": "Fibre jointing and termination: splice closures, street cabinets and the technical building. Includes acceptance measurement."
+    },
+    {
+      "code": "raccordement_client",
+      "name": "Raccordement client",
+      "unit": "pcs",
+      "crew": "drops",
+      "description": "The customer branch: service drop cable from the distribution point to the delivery point, and termination at the subscriber address."
+    },
+    {
+      "code": "remise_en_etat",
+      "name": "Remise en etat",
+      "unit": "m2",
+      "crew": "genie_civil_A",
+      "description": "Surface reinstatement after the works: roadway, footway, paving and green areas, to the standard of the road authority."
+    }
+  ]
+}
