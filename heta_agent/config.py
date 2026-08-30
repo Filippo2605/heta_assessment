@@ -26,6 +26,7 @@ class ManifestConfig(BaseModel):
     layer_count: int
     split: Literal["dev", "blind"] # Could also be a simple str type
 
+
 # -----------------------------------------------------------------
 
 
@@ -35,7 +36,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # -----------------------------------------------------------------
 
 
-def load_manifest(root_dir: Path = Path(ROOT)) -> Dict[str, ManifestConfig]:
+def load_manifest(
+        root_dir: Path = Path(ROOT)
+    ) -> Dict[str, ManifestConfig]:
+    
     """
     Function to load the manifest.json file and parse it into a dictionary of ManifestConfig objects.
     **Args**
@@ -45,9 +49,9 @@ def load_manifest(root_dir: Path = Path(ROOT)) -> Dict[str, ManifestConfig]:
         Dictionary mapping implementation names to ManifestConfig objects.
     """
 
-    file_path = os.path.join(root_dir, "manifest.json")
+    file_path: Path = root_dir / "manifest.json"
 
-    if not os.path.exists(file_path):
+    if not file_path.exists():
         raise FileNotFoundError(f"Manifest file not found at {file_path}")
 
     with open(file_path, encoding="utf-8") as f:
