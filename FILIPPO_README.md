@@ -131,6 +131,4 @@ I picked `list[str]` with a plain `= []` default for `evidence` over the `Field(
 it initially proposed, once it explained pydantic (unlike a bare Python function/dataclass default)
 safely deep-copies mutable defaults per instance; and I made the final call to stop tuning the
 system prompt at 22/24 instead of continuing to chase the last 2 dev-only failures, to avoid
-overfitting to this dev set instead of generalizing to blind. In general, COPILOT suggested more 
-features of what could be implemented. I tried to stay simple on thing I could think about in the given
-time. 
+overfitting to this dev set instead of generalizing to blind. In general, Copilot tended to suggest more features/robustness than I had time to implement — I deliberately kept scope narrow to what I could ship correctly in the time available, rather than accept every suggestion.
