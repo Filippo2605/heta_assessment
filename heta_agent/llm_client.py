@@ -16,7 +16,7 @@ load_dotenv()
 # --------------------------------------------------------
 
 
-MODEL = "claude-sonnet-4-5"  # TODO: confirm choice and justify it in the README
+MODEL = "claude-sonnet-4-6" 
 MAX_API_RETRIES = 3
 RETRY_BACKOFF_SECONDS = 2.0
 
