@@ -29,14 +29,14 @@ def list_layers(
     **Example**:
         [
             {
-                "layer_name": "example_layer",
+                "layer": "example_layer",
                 "geometry_type": "Point"
             }
         ]
     
     """
     layers_df = gpd.list_layers(impl.geopackage)
-    return layers_df.rename(columns={"name": "layer_name"}).to_dict(orient="records")
+    return layers_df.rename(columns={"name": "layer"}).to_dict(orient="records") # Rename the "name" column to "layer" for consistency
 
 
 # -------------------------------------------------------------------
@@ -58,7 +58,7 @@ def describe_layer(
 
     **Example**:
         {
-            "layer_name": "example_layer",
+            "layer": "example_layer",
             "geometry_type": "Point",
             "feature_count": 100,
             "attributes": {
@@ -77,7 +77,7 @@ def describe_layer(
     attributes = {col: str(dtype) for col, dtype in gdf.dtypes.items() if col != "geometry"}
 
     return {
-        "layer_name": layer,
+        "layer": layer,
         "feature_count": len(gdf),
         "geometry_type": geometry_type,
         "attributes": attributes,
